@@ -1,8 +1,7 @@
 # Optical Semantic Communication over Dual-Polarization Coherent Links via Differentiable Nonlinear Fiber Modeling
 
-Code for the OFC paper *"End-to-End Optical Semantic Communication across Dual-Polarization Coherent Links via
-Differentiable Nonlinear Fiber Modeling"* (H. Jammal, Y. Jiang, A. Bianco, P. Poggiolini, C. Rottondi, Politecnico di
-Torino).
+Code for the eRP paper *"End-to-End Optical Semantic Communication across Dual-Polarization Coherent Links via
+Differentiable Nonlinear Fiber Modeling"*.
 
 A semantic image transceiver for 32 GBd dual-polarization coherent links of 400 to 2480 km. It sends standard 64-QAM
 symbols with pilots and receives only the **launch power P and link length L** as channel-state information. Every other
@@ -100,11 +99,6 @@ baseline classifiers, Fig. 2(a) near-optimum power vs link length, Fig. 2(b) −
 and the compute cost.
 
 ## Citation (Currently Not Available)
-
-If you use this code, please cite the accompanying OFC paper (bibliographic details to be added on publication):
-
-> H. Jammal, Y. Jiang, A. Bianco, P. Poggiolini, C. Rottondi, "End-to-End Optical Semantic Communication across
-> Dual-Polarization Coherent Links via Differentiable Nonlinear Fiber Modeling," OFC.
 
 ## Acknowledgements
 
